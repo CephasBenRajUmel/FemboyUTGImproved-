@@ -1,5 +1,7 @@
+import game.game;
 class main{
     public static void main(){
-        //Holds main and starts the application
+        game game = new game();
+        game.start();
     }
 }
